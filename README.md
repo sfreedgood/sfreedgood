@@ -1,45 +1,67 @@
 # Sam Freedgood
 
-Software engineer building systems that solve real problems. I write code that others can understand, maintain, and extend.
+Software engineer who builds systems that solve real problems. I write code that others can understand, maintain, and extend.
 
-## What I Do
+## What I Build
 
-I build software by:
-- Breaking complex problems into manageable pieces
-- Writing clear code that explains its purpose
-- Testing assumptions before committing to solutions
-- Learning from production issues and adapting quickly
+**Full-Stack Applications**
+- Built [Async-Games](https://github.com/sfreedgood/Async-Games): TypeScript monorepo with NestJS backend and React frontend for turn-based gaming across timezones. Chose Nx for workspace management because managing multiple interdependent apps requires consistent tooling and build processes.
+- Created [PickAPark](https://github.com/sfreedgood/PickAPark_2.0.0_client): React Native mobile app with Express/PostgreSQL backend integrating National Park Service API. Users save park information to their accounts—data persistence matters more than flashy features.
+- Developed [Nomadz](https://github.com/sfreedgood/Nomadz): Travel meta-search React application. Replaced existing WordPress site with modern stack deployed to client's HostGator hosting.
+
+**Client Work & Collaboration**
+- Rebuilt [Zurutto restaurant website](https://github.com/sfreedgood/Zurutto) working with UX design team. Their designs informed the implementation; my role was translating mockups into working code.
+- Delivered [Scribblr](https://github.com/sfreedgood/Scribblr): Online writers' workshop platform. Writers need a safe space to share work and receive feedback—the technical implementation serves that human need.
 
 ## How I Work
 
 **Craftsmanship**
-- Code reviews aren't gatekeeping—they're collaborative refinement
-- Documentation lives with the code, not in a separate wiki that gets stale
-- Technical debt is tracked, prioritized, and paid down systematically
-- Performance matters, but readable code that works is better than clever code that doesn't
+- Set up Prettier, ESLint, and EditorConfig in Async-Games before writing application code. Consistent formatting isn't vanity—it eliminates bike-shedding in reviews.
+- Chose React Native for PickAPark because write-once-run-anywhere reduces maintenance burden. One codebase, two platforms.
+- Migrated Nomadz from WordPress to React. The old site worked, but scaling required different architecture. Migration preserved existing content while enabling future features.
 
 **Collaboration**
-- I ask questions when requirements are unclear rather than guessing
-- Pull requests include context: what changed, why it changed, and how to verify it
-- When debugging production issues, I share findings in real-time
-- Knowledge sharing through pairing, documentation, and post-mortems
+- Coordinated with UX team on Zurutto redesign. Designers provided mockups; I flagged technical constraints early rather than building impossible features.
+- Used Git and GitHub across all projects. Commit history tells the story of how code evolved—helpful when debugging six months later.
+- Created JavaScriptDiscussionGroup repo with colleagues to improve skills and discuss best practices. Learning happens through discussion, not just solo reading.
 
 **Problem-Solving**
-- Start with the simplest solution that could work
-- Measure before optimizing—intuition often lies
-- Failed experiments are progress; they narrow the search space
-- Root cause analysis prevents recurring issues
-
-## Current Focus
-
-Building reliable systems. Exploring how to make code more maintainable without sacrificing functionality. Reading about distributed systems, testing strategies, and software architecture.
+- Async-Games tackles async gameplay for complex turn-based games. Magic the Gathering allows actions during opponent turns—this creates challenging async scenarios. Starting with Hearts (simpler turn structure) builds foundation before tackling complex cases.
+- PickAPark integrates external API (National Park Service). External services fail, rate-limit, and change schemas. Built error handling and graceful degradation from day one.
+- Portfolio project started as fresh rebuild, not refactoring legacy code. Sometimes the right choice is controlled demolition and starting clean with modern tools.
 
 ## Technical Approach
 
-I've worked across the stack—frontend, backend, infrastructure—which means I can follow a problem wherever it leads. I prefer boring technology that works over exciting technology that might work.
+**Stack Agnostic with Preferences**
+- JavaScript/TypeScript across frontend (React, React Native) and backend (Node.js, Express, NestJS)
+- Worked with Ruby/Rails (Zarutto_Server) when project requirements demanded it
+- Comfortable with SQL databases (PostgreSQL) for data that needs consistency
+- Use Nx monorepos when managing multiple related applications
+- Deploy to various platforms: HostGator, Expo, standard hosting
 
-Languages and tools are means to an end. I've built with JavaScript, Python, Go, and others. The language matters less than understanding the problem and writing code that solves it clearly.
+**What Guides Decisions**
+- Choose boring, proven technology unless there's clear benefit to bleeding edge
+- Monorepos when apps share code; separate repos when they don't
+- External APIs require error handling—services fail, plan for it
+- Mobile development reaches users where they are, but adds deployment complexity
+- Documentation lives with code, not in separate wiki that diverges
+
+## Current Focus
+
+Building [Async-Games](https://github.com/sfreedgood/Async-Games) to solve timezone challenges for playing card games with distributed friends. Exploring how to handle complex async game states. Reading about WebSocket strategies and turn-based state management.
+
+Updating [Portfolio site](https://github.com/sfreedgood/Portfolio) with modern stack. Old one is five years out of date—starting fresh with Vite and TypeScript rather than patching legacy code.
+
+## Projects & Code
+
+Most work is visible in public repositories: [github.com/sfreedgood](https://github.com/sfreedgood)
+
+Specific projects demonstrate different aspects:
+- **Async-Games**: Nx monorepo, TypeScript, modern tooling, active development
+- **PickAPark**: Mobile development, API integration, backend architecture
+- **Nomadz**: Client work, WordPress migration, freelance delivery
+- **Zurutto**: Team collaboration, UX integration, redesign project
 
 ## Contact
 
-Open to interesting conversations about software engineering, system design, or how to build better teams. Find me on [LinkedIn](https://www.linkedin.com/in/sfreedgood/) or through GitHub.
+Open to conversations about software engineering, system design, or solving timezone problems for distributed teams. Find me on [LinkedIn](https://www.linkedin.com/in/sfreedgood/) or through GitHub.
